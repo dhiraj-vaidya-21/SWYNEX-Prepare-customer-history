@@ -16,10 +16,10 @@ This repository contains the data preparation, leakage-free feature encoding, tr
 | `data-dictionary.csv` | Field definitions and synthetic units |
 | `validation-template.csv` | Blank validation test template provided for the task |
 | `task1_prepare_customer_history.ipynb` | Jupyter Notebook with inspection, leakage-free split/encoding, and validation |
-| `clean_customer_history.csv` / `.xls` | Combined cleaned dataset with encoded `contract` features and `split` label |
-| `train_split.csv` / `.xls` | Training split (120 rows, 6 unique customers) |
-| `test_split.csv` / `.xls` | Test split (40 rows, 2 unique customers) |
-| `validation-results.csv` / `.xls` | Completed validation log for tests `T01`, `T02`, and `T03` |
+| `clean_customer_history.csv` / `.csv` | Combined cleaned dataset with encoded `contract` features and `split` label |
+| `train_split.csv` / `.csv` | Training split (120 rows, 6 unique customers) |
+| `test_split.csv` / `.csv` | Test split (40 rows, 2 unique customers) |
+| `validation-results.csv` / `.csv` | Completed validation log for tests `T01`, `T02`, and `T03` |
 
 ## Input Data Summary
 - **Shape:** 160 rows × 6 columns (`customer_id`, `tenure_months`, `monthly_charge`, `tickets`, `contract`, `churn`)
