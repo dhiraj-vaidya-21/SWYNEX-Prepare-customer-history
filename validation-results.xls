@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"PASS: Schema, completeness, and numeric constraints satisfied.","PASS: Schema, completeness, and numeric constraints satisfied.",PASS,"160 rows, 6 required cols, 0 nulls, all numeric values >= 0."
+T02,Missing or empty input,FAIL: Empty dataset provided.,FAIL: Empty dataset provided.,PASS,Passed 0-row DataFrame with valid headers; validator rejected it.
+T03,Constraint violation,FAIL: Negative value violates numeric constraint.,FAIL: Negative value violates numeric constraint.,PASS,Synthetic test set monthly_charge=-50 on row 0; validator caught violation.
